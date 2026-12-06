@@ -1,13 +1,20 @@
-<h1 align="center">Hi 👋, I'm Hamdy Sameh Hamdy</h1>
-<h3 align="center">AI & Machine Learning Enthusiast</h3>
+<h1 align="center">Hi 👋, I'm Hamdy Sameh</h1>
+<h3 align="center">.NET Developer | ASP.NET Core, C#, SQL Server</h3>
 
+Final-year Computer Science (AI) student at Alamein International University, building web applications with ASP.NET Core, C# and SQL Server.
+
+<h3 align="left">Featured projects:</h3>
+
+- **[Hub Sci](https://hubsci.runasp.net)**: online learning platform for students, instructors and admins, built with ASP.NET Core MVC (.NET 9), Entity Framework Core and SQL Server.
+- **[HR System API](https://github.com/HamdySameh55/HR-System)**: HR management REST API with .NET 9, EF Core, JWT authentication and a clean N-layer architecture.
+- **[MTP Research](https://github.com/HamdySameh55/MTP-Research)**: reproducible study of multi-token prediction for GPT-2, from my AIE417 research project.
 - 👨‍💻 All of my projects are available at [https://github.com/HamdySameh55](https://github.com/HamdySameh55)
 
 - 📫 How to reach me **hamdysameh480@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/linkedin.com/in/hamdy-sameh-9a067b2a5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/hamdy-sameh-9a067b2a5" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/hamdy-sameh-9a067b2a5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/hamdy-sameh-9a067b2a5" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
